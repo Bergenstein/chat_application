@@ -1,0 +1,23 @@
+# Erlang compiled files
+*.beam
+ebin/
+_build/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Dependencies
+deps/
+rebar3.crashdump
+
+# Test artifacts
+test_results/
+erl_crash.dump
+
+# Local environment
+.env
